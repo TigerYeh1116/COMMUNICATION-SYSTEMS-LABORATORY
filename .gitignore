@@ -1,0 +1,4 @@
+# Copyrighted course audio and generated data are not tracked
+*.wav
+*.mat
+.DS_Store
